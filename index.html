@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<!-- ประกาศประเภทเอกสารเป็น HTML5 -->
+<html lang="th">
+<!-- กำหนดภาษาหลักของหน้าเว็บเป็นภาษาไทย -->
+<head>
+<!-- กำหนดชุดอักขระ UTF-8 เพื่อแสดงผลภาษาไทยอย่างถูกต้อง -->
+<meta charset="UTF-8">
+
+<!-- ตั้งค่าหน้าจอให้แสดงผลเต็มสัดส่วนบนมือถือทุกรุ่น และรองรับขอบจอมือถือรุ่นใหม่ (viewport-fit=cover) -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+
+<!-- กำหนดสีแถบด้านบนของเบราว์เซอร์มือถือให้เป็นสีแดงโทนไปรษณีย์ไทย -->
+<meta name="theme-color" content="#ed1c24">
+
+<!-- ชื่อหัวข้อของหน้าเว็บที่แสดงบนแท็บเบราว์เซอร์และเวลาแชร์ลิงก์ใน LINE -->
+<title>แจ้งปัญหาการสมัคร Thailand Post App ปข.1</title>
+
+<!-- สร้างไอคอนเล็กๆ (Favicon) รูปตู้ไปรษณีย์ บนแท็บเบราว์เซอร์ -->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📮</text></svg>">
+
+<!-- ส่วนตกแต่ง CSS เพื่อให้หน้าเว็บใน iframe แสดงผลเต็มหน้าจอ 100% พอดีเป๊ะ -->
+<style>
+/* ล้างขอบรอบหน้าจอทั้งหมดและกำหนดพื้นหลังสีเทาอ่อนให้กลมกลืนกับตัวแอป */
+body, html { 
+  margin: 0; 
+  padding: 0; 
+  height: 100%; 
+  width: 100%; 
+  overflow: hidden; 
+  background-color: #f1f5f9; 
+}
+/* ปรับกรอบ iframe ให้ขยายเต็มความกว้างและความสูงของหน้าจอ (ใช้ 100dvh เพื่อรองรับแถบเมนูมือถือ) */
+iframe { 
+  border: none; 
+  width: 100%; 
+  height: 100%; 
+  height: 100dvh;
+  display: block;
+}
+</style>
+</head>
+<body>
+
+<!-- กรอบแสดงผลเว็บแอป Google Apps Script ด้านใน -->
+<!-- ลิงก์ Web App ใหม่ของระบบแจ้งปัญหาการสมัคร Thailand Post App ปข.1 -->
+<iframe 
+  id="mainApp"
+  src="https://script.google.com/macros/s/AKfycbwLHnJgglhrlMy6UMlaid5a_T2yAQB5p6K6Q4wCizxF0MLxP_ZETEj7xXeVES9NUMJI/exec"
+  allow="camera; microphone; geolocation; clipboard-read; clipboard-write;"
+  loading="eager"
+></iframe>
+
+</body>
+</html>
